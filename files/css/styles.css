@@ -183,17 +183,20 @@
         }
 
         .projects-grid{
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 400px));
+            display: flex;
+            flex-wrap: wrap;
             justify-content: center;
             row-gap: 5px;
             gap: 20px;
 
-            justify-items: stretch;
             padding-top: 10px;
             padding-left: 5%;
             padding-right: 5%;
             margin-bottom: 30px;
+        }
+
+        .projects-grid > *{
+            flex: 1 1 280px;
         }
 
         .project-wrapper{
