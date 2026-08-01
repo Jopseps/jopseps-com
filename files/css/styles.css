@@ -188,7 +188,7 @@
             row-gap: 5px;
             gap: 20px;
 
-            justify-items: center;
+            justify-items: stretch;
             padding-top: 10px;
             padding-left: 5%;
             padding-right: 5%;
