@@ -185,6 +185,7 @@
         .projects-grid{
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 400px));
+            justify-content: center;
             row-gap: 5px;
             gap: 20px;
 
@@ -192,6 +193,7 @@
             padding-top: 10px;
             padding-left: 5%;
             padding-right: 5%;
+            margin-bottom: 30px;
         }
 
         .project-wrapper{
