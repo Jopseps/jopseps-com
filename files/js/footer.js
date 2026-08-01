@@ -19,6 +19,6 @@ footer.innerHTML =
                 </div>
             </div>
         <div class="footer-bottom">
-            © 2025 Jopseps. All rights reserved.
+            © 2026 Jopseps. All rights reserved.
         </div>`
     
