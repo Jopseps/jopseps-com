@@ -199,9 +199,16 @@
             display: inline-block;
             overflow: visible;
         }
+
+        .project-wrapper-P{
+            max-width: 330px;
+            display: inline-block;
+            overflow: visible;
+        }
         
         .project-card{
-            width: 400px;
+            width: 100%;
+            max-width: 400px;
             background-color: rgb(255, 255, 255);
             border: 2px solid rgb(204, 204, 204);
             border-radius: 12px;
@@ -239,7 +246,8 @@
         }
 
         .project-card-P{
-            width: 330px;
+            width: 100%;
+            max-width: 330px;
             background-color: rgb(255, 255, 255);
             border: 2px solid rgb(204, 204, 204);
             border-radius: 12px;

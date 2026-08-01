@@ -6,6 +6,20 @@
             "dayEnd": 15,
             "label": "le Armageddon",
             "color": "red"
+        },
+        {
+            "month": 1,
+            "dayStart": 1,
+            "dayEnd": 2,
+            "label": "Yusuf Mert",
+            "color": "yellow"
+        },
+        {
+            "month": 4,
+            "dayStart": 6,
+            "dayEnd": 15,
+            "label": "le Armageddon",
+            "color": "red"
         }
     ]
 }
