@@ -185,7 +185,6 @@
         .projects-grid{
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            justify-content: center;
             row-gap: 5px;
             gap: 20px;
 
