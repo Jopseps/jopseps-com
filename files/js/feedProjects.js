@@ -114,7 +114,7 @@ async function setUpThings(){
     //let featuredFeed = await (await getFeedFromServer("featuredPreview")).json()
     console.log("c", projectsFeed)
     //console.log("c", projectsFeed)
-    pasteIntoHTML(multipleTurnIntoRegexes(jsonToObjects(projectsFeed))/*, multipleTurnIntoRegexes(jsonToObjects(featuredFeed))*/)
+    pasteIntoHTML(multipleTurnIntoRegexes(reverseTheOrder(jsonToObjects(projectsFeed)))/*, multipleTurnIntoRegexes(jsonToObjects(featuredFeed))*/)
 
 
 }
@@ -141,4 +141,13 @@ function jsonToObjects(json){
         return json
 
     }
+}
+
+// reverses the array objects order
+function reverseTheOrder(object){
+    let reversedObject = [];
+    for(let i = 0; i < object.length; i++){
+        reversedObject[i] = object[object.length - 1 - i];
+    }
+    return reversedObject;
 }
